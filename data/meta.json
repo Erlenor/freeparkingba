@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:25:27+00:00",
+ "updated": "2026-12-07T11:36:31+00:00",
  "sources": {
   "zony": {
    "url": "https://services8.arcgis.com/pRlN1m0su5BYaFAS/arcgis/rest/services/ZONY/FeatureServer",
@@ -12,7 +12,7 @@
      "count": 36
     }
    ],
-   "fetched": "2026-12-06T10:25:27+00:00"
+   "fetched": "2026-12-07T11:36:31+00:00"
   },
   "rezidentske": {
    "url": "https://services8.arcgis.com/pRlN1m0su5BYaFAS/arcgis/rest/services/Rezidentske_parkovanie/FeatureServer",
@@ -25,7 +25,7 @@
      "count": 71
     }
    ],
-   "fetched": "2026-12-06T10:25:27+00:00"
+   "fetched": "2026-12-07T11:36:31+00:00"
   },
   "plan_zon": {
    "url": "https://services8.arcgis.com/pRlN1m0su5BYaFAS/arcgis/rest/services/Pl%C3%A1n_Z%C3%B3n/FeatureServer",
@@ -38,7 +38,7 @@
      "count": 36
     }
    ],
-   "fetched": "2026-12-06T10:25:27+00:00"
+   "fetched": "2026-12-07T11:36:31+00:00"
   },
   "petrzalka": {
    "url": "https://services-eu1.arcgis.com/gfD2sIpeuhWr0Ulz/ArcGIS/rest/services/Vyhraden%C3%A9_parkovanie_zony/FeatureServer",
@@ -51,14 +51,13 @@
      "count": 40
     }
    ],
-   "fetched": "2026-12-06T10:25:27+00:00"
+   "fetched": "2026-12-07T11:36:31+00:00"
   },
   "osm": {
    "url": "https://www.openstreetmap.org",
-   "ok": false,
+   "ok": true,
    "count": 76,
-   "fetched": "2026-12-05T10:45:24+00:00",
-   "error": "Expecting value: line 1 column 1 (char 0)"
+   "fetched": "2026-12-07T11:36:31+00:00"
   }
  },
  "city_services": [
@@ -606,6 +605,9 @@
   "Počet_pokút_a_príjem_z_pokút_v_Bratislave_podľa_evidencie_mestskej_polície",
   "Počet_pracovníkov_vo_vybraných_kultúrnych_kreatívnych_a_informatických_činnostiach",
   "Počet_pracujúcich_zo_SODB",
+  "Počet_prechádzajúcich_chodcov_podľa_sčítačov_za_hodinu_-_test",
+  "Počet_prejazdov_cyklistov_podľa_sčítačov_za_hodinu_-_test",
+  "Počet_prejazdov_vozidiel_podľa_sčítačov_za_hodinu_-_test",
   "Počet_prekročení_dennej_limitnej_hodnoty_koncentrácie_škodlivých_látok_PM10_v_ovzduší_v_BA",
   "Počet_prepravených_osôb_MHD_v_Bratislave",
   "Počet_priestupkov_a_dopravných_priestupkov_na_1_mestského_policajta_v_Bratislave",
@@ -1174,7 +1176,6 @@
   "vyhodnotenie_cyklotras",
   "vyhradené_ťzp_all",
   "zalievanie_stromov_novej_vysadby_24mar2020",
-  "zalozenie_datasetu",
   "zameranie_oprav_2020_read_only",
   "zar_odpad_hospod",
   "zastavky_MHD_BA",
